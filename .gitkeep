@@ -1,0 +1,11 @@
+﻿# Create .gitkeep files in empty directories that should be tracked
+touch docs/architecture/.gitkeep
+touch docs/api/.gitkeep
+touch docs/deployment/.gitkeep
+touch docs/development/.gitkeep
+touch samples/clients/dotnet-client/.gitkeep
+touch samples/clients/angular-client/.gitkeep
+touch samples/data/.gitkeep
+touch build/scripts/.gitkeep
+touch build/pipelines/.gitkeep
+touch build/nuget/.gitkeep
